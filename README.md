@@ -6,7 +6,7 @@ To support container-based development, we provide container images for:
 
 ## Oracle GraalVM Container Images
 
-Oracle GraalVM container images are published in the [Oracle Container Registry](https://container-registry.oracle.com/ords/ocr/ba/graalvm) under the [GraalVM Free Terms and Conditions (GFTC) license](https://www.oracle.com/downloads/licenses/graal-free-license.html).
+Oracle GraalVM container images are published in the [Oracle Container Registry](https://container-registry.oracle.com/ords/ocr/ba/graalvm). See the registry page for the applicable license terms.
 Learn more at [Oracle Help Center](https://docs.oracle.com/en/graalvm/jdk/25/docs/getting-started/container-images/).
 
 ## GraalVM Community Edition Container Images
